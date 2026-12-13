@@ -56,7 +56,7 @@ const mdfe = MDFeCore.create({
 |--------|--------|-----------|
 | [@brasil-fiscal/core](https://github.com/brasil-fiscal/core) | Estavel | Infraestrutura compartilhada |
 | [@brasil-fiscal/nfe](https://github.com/brasil-fiscal/nfe) | Estavel | NFe e NFC-e |
-| [@brasil-fiscal/cte](https://github.com/brasil-fiscal/cte) | Em desenvolvimento | CTe |
+| [@brasil-fiscal/cte](https://github.com/brasil-fiscal/cte) | Beta (0.x) | CT-e normal, modal rodoviario |
 | **@brasil-fiscal/mdfe** | Em desenvolvimento | MDFe (este pacote) |
 
 ## Requisitos
