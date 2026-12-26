@@ -1,5 +1,8 @@
+export type TipoDocumentoVinculado = 'cte' | 'nfe' | 'mdfe';
+
 export type DocumentoVinculadoProps = {
   readonly chaveAcesso: string;
+  readonly tipo?: TipoDocumentoVinculado;
   readonly segCodBarra?: string;
   readonly indReentrega?: 0 | 1;
 };
